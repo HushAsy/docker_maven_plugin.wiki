@@ -25,15 +25,15 @@ clone项目到本地:mvn clean install
 
 setting.xml里面配置server
 
-`<servers>`
-  `<server>`
-    `<id>docker-hub</id>`
-    `<username>userName</username>`
-    `<password>xxx</password>`
-    `<configuration>`
-      `<email>xxxx</email>`
-    `</configuration>`
-  `</server>`
-`</servers>`
+	<servers>
+	  <server>
+		<id>docker-hub</id>
+		<username>userName</username>
+		<password>xxx</password>
+		<configuration>
+		  <email>xxxx</email>
+		</configuration>
+	  </server>
+	</servers>
 
 其它使用与maven普通插件一致
